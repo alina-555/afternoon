@@ -1,0 +1,194 @@
+{
+    "navTop": {
+        "item1" : "25% Off Furniture",
+        "item2": "30% Off Rugs",
+        "item3": "30% Off Lighting",
+        "item4": "Free Shipping Worldwide"
+    },
+    "navMenu": {
+        "shopAll": "Shop All",
+        "furniture": "Furniture",
+        "lighting": "Lighting",
+        "rugs": "Rugs",
+        "about": "About",
+        "stories": "Stories",
+        "contact": "Contact"
+    },
+    "navBottom": {
+        "login": "Log In"
+    },
+    "footer": {
+        "signUp": {
+            "title": "Sign Up to Our Newsletter",
+            "email": "Email",
+            "btn": "Submit",
+            "checkText": "Yes, subscribe me to your newsletter."
+        },
+        "shop": {
+            "title": "Shop",
+            "furniture": "Furniture",
+            "lighting": "Lighting",
+            "rugs": "Rugs",
+            "new": "New",
+            "sale": "Sale"
+        },
+        "customerService": {
+            "title": "Customer Service",
+            "shipping": "Shipping & Returns",
+            "policy": "Store Policy",
+            "payment": "Payment Methods",
+            "faq": "FAQ"
+        },
+        "about": {
+            "title": "About After.noon",
+            "story": "Our Story",
+            "brands": "Brands & Designers",
+            "stores": "Stores",
+            "contact": "Contact"
+        },
+        "address": "500 Terry Francine Street, San Francisco, CA 94158"
+    },
+    "homePage": {
+        "sliderContent": {
+            "title": "The Annual Holiday Sale",
+            "text": "I'm a title. Click here to add your own text and edit me.",
+            "btn": "Shop Now"
+        },
+        "type": {
+            "furniture": "Furniture",
+            "lighting": "Lighting",
+            "rugs": "Rugs",
+            "sale": "Sale"
+        },
+        "bestsellers": "bestsellers",
+        "cozy": {
+            "title": "Cozy Sophistication",
+            "text": "I'm a paragraph. Click here to add your own text and edit me. Let your users get to know you.",
+            "btn": "Shop Furniture"
+        },
+        "houseVisit": {
+            "title": "House Visit: Jane Levi's Californian Oasis",
+            "text": "I'm a paragraph. Click here to add your own text and edit me. Let your users get to know you.",
+            "btn": "Read Story"
+        },
+        "brands": "Brands & Designers",
+        "afternoon": "AfternoonAtHome"
+    },
+    "aboutPage": {
+        "title": "About Us",
+        "firstText": "I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. I’m a great place for you to tell a story and let your users know a little more about you",
+        "secondText": "I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. Feel free to drag and drop me anywhere you like on your page. I’m a great place for you to tell a story and let your users know a little more about you.",
+        "thirdText": "This is a great space to write a long text about your company and your services. You can use this space to go into a little more detail about your company. Talk about your team and what services you provide. Tell your visitors the story of how you came up with the idea for your business and what makes you different from your competitors. Make your company stand out and show your visitors who you are."
+    },
+    "contactPage": {
+        "title": "Contact",
+        "customerTitle": "Customer Service",
+        "customerText": "I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. I’m a great place for you to tell a story and let your users know a little more about you.",
+        "tel": "Tel",
+        "email": "Email",
+        "form": {
+            "first": "First Name",
+            "last": "Last Name",
+            "email": "Email",
+            "phone": "Phone",
+            "message": "Type your message here...",
+            "btn": "Submit"
+        },
+        "store": "Store",
+        "address": "500 Terry Francine Street, San Francisco, CA 94158",
+        "open": "Opening Hours",
+        "workingHours1": "Monday-Saturday 10-6 pm",
+        "workingHours2": "Sunday 12-5 pm"
+    },
+    "validation": {
+        "required": "This field is required",
+        "minName": "Min 2 characters",
+        "invalidEmail": "Invalid email",
+        "minMessage": "Message is too short"
+    },
+    "categoryFilter": {
+        "browseBy": {
+            "browseByTitle": "Browse by",
+            "allProducts": "All Products",
+            "bestsellers": "Bestsellers",
+            "furniture": "Furniture",
+            "lighting": "Lighting",
+            "new": "New",
+            "rugs": "Rugs",
+            "sale": "Sale"
+        },
+        "filterBy": {
+            "color": "Color"
+        }
+    },
+    "productState": {
+        "bestseller": "Bestseller",
+        "new": "New",
+        "sale": "Sale"
+    },
+    "allProductsPage": {
+        "title": "All Products",
+        "description": "This is your category description. It’s a great place to tell customers what this category is about, connect with your audience and draw attention to your products."
+    },
+    "furniturePage": {
+        "title": "Furniture",
+        "description": "This is your category description. It’s a great place to tell customers what this category is about, connect with your audience and draw attention to your products."
+    },
+    "lightingPage": {
+        "title": "Lighting",
+        "description": "This is your category description. It’s a great place to tell customers what this category is about, connect with your audience and draw attention to your products."
+    },
+    "rugsPage": {
+        "title": "Rugs",
+        "description": "This is your category description. It’s a great place to tell customers what this category is about, connect with your audience and draw attention to your products."
+    },
+    "bestsellersPage": {
+        "title": "Bestsellers",
+        "description": "This is your category description. It’s a great place to tell customers what this category is about, connect with your audience and draw attention to your products."
+    },
+    "newPage": {
+        "title": "New",
+        "description": "This is your category description. It’s a great place to tell customers what this category is about, connect with your audience and draw attention to your products."
+    },
+    "salePage": {
+        "title": "Sale",
+        "description": "This is your category description. It’s a great place to tell customers what this category is about, connect with your audience and draw attention to your products."
+    },
+    "productFilter" :{
+        "products": "products",
+        "sortBy": "Sort By",
+        "filterSort": "Filter & Sort",
+        "recommended": "Recommended",
+        "nameAZ": "Name A-Z",
+        "nameZA": "Name Z-A",
+        "priceLowHigh": "Price(low to high)",
+        "priceHighLow": "Price(high to low)"
+
+    },
+    "oneProductPage": {
+        "sku": "SKU",
+        "color": "Color",
+        "quantity": "Quantity",
+        "productInfo": "ProductInfo",
+        "policyTitle": "Return & Refund Policy",
+        "policyText": "I’m a Return and Refund policy. I’m a great place to let your customers know what to do in case they are dissatisfied with their purchase. Having a straightforward refund or exchange policy is a great way to build trust and reassure your customers that they can buy with confidence.",
+        "shippingTitle": "Shipping Info",
+        "shippingText": "I'm a shipping policy. I'm a great place to add more information about your shipping methods, packaging and cost. Providing straightforward information about your shipping policy is a great way to build trust and reassure your customers that they can buy from you with confidence.",
+        "description": "I'm a product description. I'm a great place to add more details about your product such as sizing, material, care instructions and cleaning instructions.",
+        "btn": "Add To Cart"
+    },
+    "cart": {
+        "title": "Cart",
+        "titleItems": "item",
+        "totalItems": "Total Items",
+        "totalPrice": "Total Price",
+        "checkout": "Checkout"
+    },
+    "storiesPage": {
+        "title": "Stories",
+        "subtitle": "I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. I’m a great place for you to tell a story and let your users know a little more about you",
+        "allPosts": "All Posts",
+        "logIn": "Log In",
+        "signUp": "Sign Up"
+    }
+}
