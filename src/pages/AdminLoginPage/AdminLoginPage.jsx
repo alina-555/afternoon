@@ -78,11 +78,11 @@ export default function AdminLoginPage() {
         <CardContent>
           <form onSubmit={formik.handleSubmit} className="space-y-6 flex flex-col gap-4">
             <div className="flex flex-col gap-1">
-              <Label htmlFor="username">Մուտքնուն</Label>
+              <Label htmlFor="username">Log In</Label>
               <Input
                 id="username"
                 name="username"
-                placeholder="Մուտքանուն"
+                placeholder="Log In"
                 value={formik.values.username}
                 onChange={formik.handleChange}
                 onBlur={formik.handleBlur}
@@ -95,7 +95,7 @@ export default function AdminLoginPage() {
             </div>
 
             <div className="flex flex-col gap-1">
-              <Label htmlFor="password">Գաղտնաբառ</Label>
+              <Label htmlFor="password">Password</Label>
               <div className="relative mt-1">
                 <Input
                   id="password"
